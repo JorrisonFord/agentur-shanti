@@ -1,7 +1,7 @@
 {
   "home": {
-    "welcome": "Willkommen bei Agentur Shanti Yoga ",
-    "title": "Finde deinen\neigenen Rhythmus.",
+    "welcome": "Willkomen in unserem Yoga- und Pilatesstudio",
+    "title": "Finde deinen\neigenen Rhythmus",
     "heroImage": {
       "src": "/images/AgenturShanti_YogaRaum.JPG",
       "alt": "Yoga-Praxis in einem hellen Raum"
@@ -9,8 +9,8 @@
     "coursesButton": "Kurse entdecken",
     "studioButton": "Das Studio kennenlernen",
     "introEyebrow": "Deine Praxis. Dein Raum.",
-    "introTitle": "Ein Moment nur für dich.",
-    "introDescription": "Ob du neu auf der Matte bist oder schon lange praktizierst: Bei uns findest du Raum, dich zu bewegen, zur Ruhe zu kommen und deine eigene Praxis zu entwickeln.",
+    "introTitle": "Ein Moment nur für dich",
+    "introDescription": "Ob du neu auf der Matte bist oder schon länger praktizierst: Bei uns findest du Raum, dich zu bewegen, zur Ruhe zu kommen und deine eigene Praxis zu entwickeln.",
     "aboutLink": "Mehr über uns",
     "coursesEyebrow": "Unser Angebot",
     "coursesTitle": "Finde deinen Flow.",
